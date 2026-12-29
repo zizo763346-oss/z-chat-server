@@ -1,0 +1,6 @@
+node_modules/
+zchat.db
+zchat.db-shm
+zchat.db-wal
+uploads/*
+!uploads/.gitkeep
